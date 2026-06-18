@@ -1,0 +1,15 @@
+{
+  "name": "webdriver-cucumber-repo",
+  "version": "1.0.0",
+  "description": "WebdriverJS + Cucumber project: navigate, get title, assert, quit",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "selenium-webdriver": "^4.21.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0"
+  }
+}
